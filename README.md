@@ -116,6 +116,22 @@
 * AI 状态同步玩法
 * 一键触发常用开发动作
 
+#### 微信输入法语音工作流（Windows）
+
+把 X1 的语音键变成微信输入法的语音触发器。实测识别质量、上屏速度与智能整理（自动去口头语、断句加标点）全面优于本地模型和 Win+H 方案，且触发走输入法全局快捷键，不依赖桌面客户端常驻运行。
+
+- 作者：CuteSamurai24
+- 项目链接：https://github.com/AhakeyAI/desktop/issues/59（含三种语音方案实测对比）
+- 适配设备：AhaKey X1（Windows）
+- 项目类型：workflow / 教程
+- 是否需要烧录 HEX：否
+- 是否仍兼容官方桌面端：是（把 Key1 改回原绑定即可切回）
+- 使用说明：
+  1. 安装微信输入法，确认其语音快捷键为 Ctrl+Shift+Win（默认值）
+  2. 在 AhaKey Studio 中将 Key1 绑定为 Ctrl+Shift+Win 组合并写入键盘
+  3. 轻点语音键即触发微信语音输入：边说边出字、自动整理，无需按住
+- 备注：四个模式槽可绑同一快捷键，与官方语音方案可随时互切
+
 ---
 
 ### SDK Demos / SDK 示例项目
@@ -485,6 +501,22 @@ Good fits:
 * voice-to-prompt flows
 * AI status sync behaviors
 * one-key development actions
+
+#### WeChat Input Method Voice Workflow (Windows)
+
+Turn the X1 voice key into a trigger for WeChat IM voice input. In real-world testing, its recognition quality, live-streaming transcription, and smart cleanup (auto punctuation & filler-word removal) clearly outperform both the built-in local model and Win+H — and since it goes through the IM global hotkey, the desktop client doesn't even need to keep running.
+
+- Author: CuteSamurai24
+- Link: https://github.com/AhakeyAI/desktop/issues/59 (side-by-side comparison of the three voice options)
+- Device: AhaKey X1 (Windows)
+- Type: workflow / tutorial
+- Requires custom HEX: no
+- Still compatible with the official desktop client: yes (rebind Key1 to switch back anytime)
+- How to use:
+  1. Install WeChat IM and confirm its voice hotkey is Ctrl+Shift+Win (default)
+  2. In AhaKey Studio, bind Key1 to the Ctrl+Shift+Win combo and write to the keyboard
+  3. Tap the voice key to start/stop WeChat voice input with live text and auto cleanup
+- Note: all four mode slots can share the same binding
 
 ---
 
